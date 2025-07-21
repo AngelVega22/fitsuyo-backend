@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=fitsuyo_backend
+POSTGRES_USER=XyCDwxHfSGRRsFyJpxvxwaBuFjStuwcS
+POSTGRES_PASSWORD=DgskBNc8l3TrD0c2LaK02GgNF9lCRcIMBcLpVsYaAHRQi5RWblllDM3HIaTXKyLc
